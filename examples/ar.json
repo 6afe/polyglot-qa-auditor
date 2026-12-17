@@ -1,0 +1,4 @@
+{ "menu": { "play": "العب", "quit": "إنهاء اللعبة" },
+  "hud": { "greeting": "مرحباً بعودتك، {name}!", "coins": "لديك %1$d عملة" },
+  "items": { "count": { "zero": "لا عناصر", "one": "عنصر واحد", "two": "عنصران", "few": "{count} عناصر", "many": "{count} عنصراً", "other": "{count} عنصر" } },
+  "shop": { "buy": "اشترِ الآن" } }

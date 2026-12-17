@@ -1,0 +1,4 @@
+{ "menu": { "play": "Spielen", "quit": "Spiel beenden" },
+  "hud": { "greeting": "Willkommen zurück, {name}!", "coins": "Du hast %1$d Münzen" },
+  "items": { "count": { "one": "{count} Gegenstand", "other": "{count} Gegenstände" } },
+  "shop": { "buy": "Buy now" } }

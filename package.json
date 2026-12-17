@@ -1,0 +1,47 @@
+{
+  "name": "polyglot-qa-auditor",
+  "version": "1.0.0",
+  "description": "Localization and RTL QA auditor for all world languages: missing keys, placeholders, CLDR plurals, bidi, expansion and shaping checks for JSON/CSV/PO/Android translation files.",
+  "type": "module",
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "exports": {
+    ".": {
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    }
+  },
+  "bin": {
+    "polyglot-qa": "./bin/cli.mjs"
+  },
+  "files": [
+    "src",
+    "bin",
+    "examples",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "demo": "node bin/cli.mjs --help"
+  },
+  "keywords": [
+    "localization",
+    "l10n",
+    "i18n",
+    "rtl",
+    "bidi",
+    "plural",
+    "cldr",
+    "translation",
+    "qa",
+    "godot",
+    "unity",
+    "roblox"
+  ],
+  "license": "MIT",
+  "author": "Mohammed Alshehri (6afe)",
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,4 @@
+{ "menu": { "play": "Play", "quit": "Quit game" },
+  "hud": { "greeting": "Welcome back, {name}!", "coins": "You have %1$d coins" },
+  "items": { "count": { "one": "{count} item", "other": "{count} items" } },
+  "shop": { "buy": "Buy now" } }
